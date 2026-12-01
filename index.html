@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="google" content="notranslate">
+<meta name="format-detection" content="telephone=no">
+<title>Grammar Test — Future Tenses · Unit 3 (Variant 1)</title>
+<style>
+:root{
+  --bg:#eef6e3;--bg2:#e4f0d5;--surface:#ffffff;--surface2:#f7f0e8;
+  --ink:#2f2a21;--ink-soft:#6d6454;--ink-faint:#9a9285;
+  --accent:#6f4e37;--accent-dark:#543a28;--accent-soft:#f2e8df;
+  --ok:#356d25;--ok-soft:#e2f0d2;
+  --warn:#9d5a16;--warn-soft:#fdf1dd;--danger:#a83232;--danger-soft:#fbeaea;
+  --line:#d5cabf;--radius:12px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;font-size:17px;line-height:1.6;overflow-x:hidden}
+button,input{font:inherit;color:inherit}
+button{touch-action:manipulation;cursor:pointer}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 120px}
+.hidden{display:none !important}
+.noselect{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+input{-webkit-user-select:text;user-select:text}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:20;background:var(--bg2);border-bottom:1px solid var(--line);padding:8px 16px;padding-top:max(8px,env(safe-area-inset-top))}
+.topbar-in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.tb-title{font-weight:700;font-size:15px;line-height:1.25;color:var(--accent-dark)}
+.tb-sub{font-size:13px;color:var(--ink-soft)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;font-size:18px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px 12px;white-space:nowrap;color:var(--ok)}
+.timer.low{color:var(--warn);background:var(--warn-soft);border-color:var(--warn)}
+.progress{max-width:760px;margin:6px auto 0;height:6px;background:var(--surface);border-radius:999px;overflow:hidden}
+.progress>div{height:100%;background:var(--accent);width:0;transition:width .3s}
+/* cards */
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px;margin:16px 0}
+h1{font-size:24px;line-height:1.25;margin:0 0 4px;color:var(--accent-dark)}
+h2{font-size:19px;line-height:1.35;margin:0 0 12px;color:var(--accent-dark)}
+.section{font-size:13px;letter-spacing:.08em;font-weight:700;color:var(--accent);margin:8px 0 0}
+.subnote{font-size:15px;font-style:italic;color:var(--ink-soft);margin:-4px 0 14px}
+.note{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+.banner{border-radius:10px;padding:10px 14px;margin:12px 0;font-weight:600;font-size:15px}
+.banner.warn{background:var(--warn-soft);color:var(--warn);border:1px solid var(--warn)}
+.banner.danger{background:var(--danger-soft);color:var(--danger);border:1px solid var(--danger)}
+ul.rules{padding-left:20px;margin:8px 0}
+ul.rules li{margin:4px 0}
+label.fl{display:block;font-weight:600;font-size:15px;margin:12px 0 4px}
+input.txt{width:100%;font-size:17px;padding:12px 14px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface);min-height:48px}
+input:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.err{color:var(--danger);font-size:14px;margin-top:6px;min-height:1em}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:12px;border:0;background:var(--accent);color:#fff;font-weight:700;font-size:17px}
+.btn:hover{background:var(--accent-dark)}
+.btn.sec{background:var(--surface);color:var(--accent-dark);border:1.5px solid var(--accent)}
+.btn.sec:hover{background:var(--accent-soft)}
+.btn:focus-visible,.gap-btn:focus-visible,.pick:focus-visible,.pill:focus-visible{outline:3px solid var(--accent-dark);outline-offset:2px}
+.btn.wide{width:100%}
+/* items */
+.item{display:flex;gap:10px;padding:14px 0;border-top:1px solid var(--accent-soft)}
+.item:first-of-type{border-top:0}
+.num{flex:0 0 auto;min-width:1.6em;font-weight:700;color:var(--accent)}
+.body{flex:1 1 auto;min-width:0}
+.cue{font-weight:700;color:var(--accent-dark);white-space:nowrap}
+.cue.it{font-style:italic}
+input.gap{display:inline-block;width:13em;max-width:100%;font-size:17px;padding:4px 8px;margin:2px 2px;border:0;border-bottom:2px solid var(--accent);border-radius:6px 6px 0 0;background:var(--surface2);min-height:40px;vertical-align:baseline}
+input.gap.wide{width:18em}
+.blank-mark{display:inline-block;min-width:4.5em;border-bottom:2px solid var(--accent);margin:0 3px;vertical-align:baseline;height:1.1em}
+/* ex2 mcq pills */
+.pills{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.pill{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px;border:1.5px solid var(--line);border-radius:999px;background:var(--surface2);font-size:16px;text-align:left}
+.pill:hover{border-color:var(--accent);background:var(--accent-soft)}
+.pill.sel{border-color:var(--accent);background:var(--accent);color:#fff;font-weight:600}
+.pill .pl{font-weight:700;font-style:normal;opacity:.85}
+.pill .pt{font-style:italic}
+/* ex3 transform */
+.example{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:8px;font-size:16px}
+.kw{display:inline-block;background:var(--accent);color:#fff;font-weight:700;letter-spacing:.06em;border-radius:6px;padding:1px 10px;margin:6px 0;font-size:15px}
+.src{margin:0}
+.tgt{margin:4px 0 0}
+.wc{font-size:14px;color:var(--ink-soft);margin-top:4px}
+.wc.ok{color:var(--ok);font-weight:600}
+.wc.bad{color:var(--danger);font-weight:600}
+/* ex4 error correction */
+.text{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:16px;margin-bottom:14px}
+.text h3{text-align:center;margin:0 0 10px;font-size:18px;color:var(--accent-dark)}
+.text p{margin:0 0 12px;line-height:1.75}
+.text p:last-child{margin-bottom:0}
+.text.cloze p{line-height:2.15}
+.err-hdr{display:grid;grid-template-columns:2em 1fr 22px 1fr;gap:8px;font-size:14px;font-weight:700;color:var(--ink-soft);padding:0 0 6px}
+.err-row{display:grid;grid-template-columns:2em 1fr 22px 1fr;gap:8px;align-items:center;padding:6px 0;border-top:1px solid var(--accent-soft)}
+.err-row:first-of-type{border-top:0}
+.err-arr{text-align:center;font-weight:700;color:var(--accent)}
+input.ef{width:100%;font-size:16px;padding:8px 10px;border:1.5px solid var(--line);border-radius:8px;background:var(--surface);min-height:44px}
+/* ex7 chips cloze */
+.wordbox{background:var(--surface2);border:1px solid var(--line);border-radius:10px;padding:12px;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:14px}
+.chip{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:6px 13px;font-weight:600;font-size:15px;color:var(--ink)}
+.chip.used{color:var(--ink-faint);text-decoration:line-through;background:transparent;border-color:transparent}
+.gap-btn{display:inline-flex;align-items:center;gap:6px;min-height:44px;min-width:9.5em;padding:4px 12px;margin:2px;border:1.5px dashed var(--accent);border-radius:10px;background:var(--surface);font-size:16px;vertical-align:middle;text-align:left}
+.gap-btn.filled{border-style:solid;background:var(--accent-soft);font-weight:600;color:var(--accent-dark)}
+.gap-btn .ph{color:var(--ink-faint);font-weight:400}
+/* footbar */
+.footbar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:var(--bg2);border-top:1px solid var(--line);padding:10px 16px;padding-bottom:max(10px,env(safe-area-inset-bottom))}
+.footbar-in{max-width:760px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.count{font-size:15px;color:var(--ink-soft)}
+/* modal */
+.overlay{position:fixed;inset:0;z-index:50;background:rgba(47,42,33,.45);display:flex;align-items:center;justify-content:center;padding:16px}
+.modal{background:var(--surface);border-radius:14px;max-width:480px;width:100%;max-height:90vh;overflow:auto;padding:20px}
+.modal h3{margin:0 0 10px;font-size:18px;color:var(--accent-dark)}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:12px 0}
+.pick{min-height:48px;border:1.5px solid var(--line);border-radius:10px;background:var(--surface2);font-weight:600;font-size:15px;padding:8px 10px;text-align:left}
+.pick:hover{border-color:var(--accent);background:var(--accent-soft)}
+.pick.cur{border-color:var(--accent);background:var(--accent);color:#fff}
+.mbtns{display:flex;flex-wrap:wrap;gap:8px;justify-content:flex-end;margin-top:12px}
+.mbtns .btn{min-height:46px;padding:0 18px;font-size:16px}
+.center{text-align:center}
+.big{font-size:48px;line-height:1;color:var(--ok)}
+@media (max-width:560px){
+  .wrap{padding:12px 12px 120px}
+  .card{padding:16px}
+  .picks{grid-template-columns:1fr}
+  input.gap,input.gap.wide{width:100%}
+  .gap-btn{width:100%}
+  .pills{flex-direction:column}
+  .pill{width:100%}
+  .err-hdr{display:none}
+  .err-row{grid-template-columns:1.6em 1fr;gap:6px;padding:10px 0}
+  .err-row .err-arr{grid-column:2;text-align:left;font-size:13px;padding-left:4px}
+  .err-row input.ef:last-of-type{grid-column:2}
+}
+@media print{body{display:none !important}}
+</style>
+</head>
+<body class="notranslate">
+<noscript><div class="wrap"><div class="card">Please enable JavaScript to take this test.</div></div></noscript>
+
+<div id="topbar" class="topbar hidden noselect">
+  <div class="topbar-in">
+    <div><div class="tb-title">Grammar Test — Future Tenses · Unit 3</div><div class="tb-sub" id="exind">Exercise 1 of 7</div></div>
+    <div class="timer" id="timer" aria-live="off">50:00</div>
+  </div>
+  <div class="progress"><div id="prog"></div></div>
+</div>
+
+<main class="wrap" id="app"></main>
+
+<div id="footbar" class="footbar hidden noselect">
+  <div class="footbar-in">
+    <div class="count" id="count">Answered 0 of 6</div>
+    <button class="btn" id="nextBtn" type="button">Next exercise →</button>
+  </div>
+</div>
+
+<div id="overlay" class="overlay hidden" role="dialog" aria-modal="true"><div class="modal" id="modal"></div></div>
+<iframe name="gfsink" id="gfsink" title="sink" style="display:none" tabindex="-1" aria-hidden="true"></iframe>
+
+<script>
+(function(){
+'use strict';
+
+/* ================= CONFIG ================= */
+var CONFIG = {
+  TITLE: 'Grammar test Future Tenses B2 Higher \u2014 Unit 3 (Variant 1, 50)',
+  MINUTES: 50,
+  WARN_MINUTES: 5,
+  FORM_ID: '1FAIpQLScZamsIC7Gs0Y1iOMRYXWR4zjM4ajlqBlWQT39PqI2e53a32g',
+  ENTRY: {
+    firstName: 'entry.1834662444',
+    surname:   'entry.1080716408',
+    group:     'entry.981803904',
+    score:     'entry.1831753476',
+    errors:    'entry.1380005543',
+    integrity: 'entry.1849910492'
+  },
+  PROG_KEY: 'ut_gram_unit3_v1_prog',
+  DONE_KEY: 'ut_gram_unit3_v1_done',
+  RESET_PARAM: 'teacher',
+  RESET_VALUE: 'reset',
+  AWAY_MIN_MS: 2000,
+  BURST_CHARS: 8,
+  ERR_LIMIT: 6000,
+  INT_LIMIT: 4000,
+  AWAY_LIST_MAX: 40
+};
+var SALT = "u3gv1-73b96a284333";
+var KEY_HASHES = {"1.1":["a954886664877659557f10cac95086eb","570313965448eb1583250bd781fffcfd"],"1.2":["ce269168ae4b2225c9e85b0dc1719bb2"],"1.3":["52402ea68099d7db8e658c170722050d","d0311ba61ac07a31b7b1275dbe51ab4c"],"1.4":["9e60bb58d50db0a7cd9edd23cd27e8f2","9b63d12045b25227aa3f574327ba402a"],"1.5":["be3eb1ba5009e56bb78533e7f90bd2dc","1e73446f8677caf5e7f6aaf4d09c3c38"],"1.6":["b8d826bd5a2c471b2d424c0947bff5f7","67d5b6e8b40de0c243e57a8800c186c2"],"2.1":["4dfd0db33a608a75a5ff7422216abdfb"],"2.2":["ee43491ab66884af6657ec1d6928fc1d"],"2.3":["8fefff48f1472e279813d5fbbfd3c073"],"2.4":["090d1b5fde1bad093135941fc76c1ce4"],"2.5":["59a5a878f6ed9248ea2540bbacbe71bc"],"2.6":["8867c164065a852fa721df85f98aae49"],"3.1":["5ee0000d23b65874d8f507fe22096a43","91f672a4e3f8c80389250960753eb16f"],"3.2":["ee4d9665dce19bf796be3f994564a949"],"3.3":["8160bba214bb58f66e74bcad95b27674","87407f463d68d880724d1aada00b9717","46788ccf704eda79aa5dfd5db9b906a1","a9b4d52daf34c30ccb05056400ec9e96"],"3.4":["1fb240c2c1ee1607c9a3603916b12b38"],"3.5":["3ecaeaef1df7d165a84fb21dae56c863"],"3.6":["23ec17044c57fcad0d3d699d1ab21c13"],"4.1":["d9de6c6ba2965af4708c76ea25d4548a","774f43183287c33639586b3308194f8c","1c1e9ffb1a3f7d116a3638dc3b9dcd73","49dc96165ea79a1f50de9ce2e1867b0f","dae82dbbbb2e7cda4535465c36152158"],"4.2":["e5e047d2cedd0651bd318dab9a192c35","807ff4e1045a408fabeb1cb6d71d6aeb","739f97b3bbee5add5cfb61b9805f220b","2fc3d7a2f760b5f37bb53ae1e8943078","ba34c33166c14935888213ffe605c46d"],"4.3":["af8258cc3aac4f0df338065abf3765c1","1d4a18ff71ac9f50bd0360b92e80e1e7","3fb440f8ee105fe1a6b454502e27d867","9e9986ed59b1505d357b71702821cba2","ffe6b5ddc06b9912630429f1fd1f4f8b","bdde7f909a46e9c286f039bf3bc43115","25994795a6011e3819a8cfbf489c9acd"],"4.4":["6a0c3fdc1da77ce038bd4f78dae6b20c","62c3358cf40d9c33f0f418da385724fc","2950db49d1a34306a26cf177cc8bb863","7587fac560f3703bb358aff6c2eeff46","bbf0c7144f11bec08adc8ea2d4b96675","a6e970fada404bca8440cd3467adb611"],"4.5":["5a43f3a00a7dc0c2bb7fea7c539c8b64","d12d81a24459628a2d30840db1819edd","c3fcee15da483051959f1d4fa5da9779","80378d1b59ac18c83a150a394ab884db"],"4.6":["8420cb88a78c596213200c488acc9f51","d00d33468927f25d38324f792df4b5c8","f8afb922551024bcf5d45cb4097565c6","08fa31b616ebc657e11340f2541b9f92","a8089904cccf95d6c2f2eefa3cb6a0dc","9ff010777c52b9be488ff232c835a20e"],"4.7":["32365ff6e42dc381b70e1420df51a5cb","0a1733e47139d2d8be279d850b528aec","e5a5cd9556af8b3654a4ca0eb0ff6c8f","cd0ede351e3e5dce48142ba0bcac7388","af3cf813c939a34c71ee28df611f92d9","5a5853e1fed18e355d348ad51fd89ccd"],"4.8":["aec1ffe6526c09b45c9699fdabbeae97","5838cb349e3216f5e26bd465231e9f7e","71958969413984ab122a3cc3f61503c3","46d32dfdc9bbaf879132cdfc952089a3","4dff93a02a990c667c42a0b5bf4fab81"],"5.1":["591401707cb91672d7dd534ce051f586"],"5.2":["a7296491a30e114e0dc567d559224ecf","92d13db761c4832b336f02ed00e584c4"],"5.3":["d5c080da397dfe223ce9adfe78dc31a1"],"5.4":["b60eaa580abb85fc7ca8f349fc10871b","d92c4fd018d2fa017ea8077649c75a42"],"5.5":["adb91f54f7d349df2331e2b69366b6ce"],"5.6":["ac98a0a3556de9d5b1b689de9c5bd4f7","5a202e8ab4d4f4b9167173adf0fc3ae8"],"5.7":["31ad840ac2be3c00cce12472480aba8a"],"6.1":["025d1ce997a9f83727c733a7f58891f0","b62c7292be3dcb8cbec9b73f7f1686d1"],"6.2":["60a06276694b43686b8d85fd29ae7b20","3c10180871e26ba201ca88f3a208f53b"],"6.3":["9ed528f68aa6f87d3eeb74c10124b4f3","4280daeb3c8c42d2c5cd06a19a637faa"],"6.4":["50079d98dbdd31f0a2610d3cb0bf413f","5a1e4436f3e78d7b5bd76a01b179df9e"],"6.5":["b29abcb88d7fb0af797377d5820571e1","af8e3ed41654da4172f08df2ed8ec1f2"],"6.6":["56ebc2609b886f253bb5334f451512a4"],"6.7":["75b5aa7e8d7a3fb29708fadea5efcfb0"],"7.1":["f0ca9427def0cfb26805fdb86307b186"],"7.2":["bef8717bacef9b48d704d988f3b9699a"],"7.3":["8a43c516e9af32b44a937633877ca76f"],"7.4":["f6eb81cd58e59e64e6409f6b9ff552c5"],"7.5":["a03a9e5be8c99bd89660cda43991a0db"],"7.6":["538a20c285bbd79b28aad33125c582b6"],"7.7":["b2f89d8a0217e9abd07c51b3a47186be"],"7.8":["914dd4b55b09b4d62809f2a7cd4711ee"],"7.9":["0fb4cba1cd04860e13f27c029aa1bf2d"],"7.10":["262b578f9d2bbff59d1e1acdf61adc9f"]};
+
+/* ================= DATA ================= */
+var DATA = [{"n":1,"section":"GRAMMAR","type":"verbs","title":"Complete the sentences with the correct form of the verb given.","items":[{"id":"1.1","t":"“My suitcase handle has just snapped right outside the terminal entrance!” — “Here, give it to me — I {g} it to the check-in desk for you.”","cue":"carry"},{"id":"1.2","t":"According to the port timetable, the ferry to the island {g} at 08:15 tomorrow, just as it does every weekday.","cue":"depart"},{"id":"1.3","t":"Watch out — that heavy bag on the luggage rack has started sliding, and it {g} straight onto your head!","cue":"fall"},{"id":"1.4","t":"Nothing is booked yet, but we’ve already settled on our plan: we {g} the coast of northern Norway next summer.","cue":"explore"},{"id":"1.5","t":"Sorry, I can’t make it to the sailing club at seven tomorrow — I {g} dinner with my uncle before his flight; we booked the restaurant last week.","cue":"have"},{"id":"1.6","t":"“I’m terrified I’ll miss the boarding call if I close my eyes for ten minutes.” — “Get some rest — I promise I {g} you sleep through it.”","cue":"not / let"}]},{"n":2,"section":"GRAMMAR","type":"mcq","title":"Choose the correct alternative (a, b or c).","items":[{"id":"2.1","t":"Look at that overloaded luggage trolley wobbling across the terminal — the whole stack of suitcases {g} any second now!","opts":[{"id":"o1","w":"collapses"},{"id":"o2","w":"is going to collapse"},{"id":"o3","w":"is collapsing"}]},{"id":"2.2","t":"We {g} in a small guesthouse near Edinburgh next weekend — we confirmed the booking and paid the deposit last Tuesday.","opts":[{"id":"o1","w":"are staying"},{"id":"o2","w":"stay"},{"id":"o3","w":"will have stayed"}]},{"id":"2.3","t":"Don’t phone me at half past nine tomorrow morning — I {g} over the Atlantic on my way to Montreal.","opts":[{"id":"o1","w":"will have flown"},{"id":"o2","w":"fly"},{"id":"o3","w":"will be flying"}]},{"id":"2.4","t":"Passengers cannot enter the departure lounge until security staff {g} their hand luggage.","opts":[{"id":"o1","w":"will check"},{"id":"o2","w":"have checked"},{"id":"o3","w":"will have checked"}]},{"id":"2.5","t":"Aviation specialists expect that supersonic aircraft {g} long-distance travel within the next thirty years.","opts":[{"id":"o1","w":"are transforming"},{"id":"o2","w":"transform"},{"id":"o3","w":"will transform"}]},{"id":"2.6","t":"By the time our cruise ship reaches Lisbon on Friday, the crew {g} over three thousand kilometres.","opts":[{"id":"o1","w":"will have sailed"},{"id":"o2","w":"will be sailing"},{"id":"o3","w":"are sailing"}]}]},{"n":3,"section":"GRAMMAR","type":"transform","title":"Complete the second sentence using the word given. Write between two and five words, including the word given. Do not change the word given; a contraction counts as one word.","example":{"src":"Our flight is scheduled to leave at 06:45 tomorrow morning.","kw":"LEAVES","tgt":"Our flight <b>leaves</b> at 06:45 tomorrow morning."},"items":[{"id":"3.1","src":"We have already decided to book a direct flight instead of travelling by sea.","kw":"GOING","t":"We {g} a direct flight instead of travelling by sea."},{"id":"3.2","src":"Tomorrow evening our ferry is scheduled to cross the English Channel between eight and eleven.","kw":"WILL","t":"At half past nine tomorrow evening, our ferry {g} the English Channel."},{"id":"3.3","src":"The supersonic jet will land before the journalists reach the viewing gallery.","kw":"ALREADY","t":"By the time the journalists reach the viewing gallery, the supersonic jet {g}."},{"id":"3.4","src":"First the captain must sign the departure log, and only after that will the ferry leave port.","kw":"HAS","t":"The ferry won’t leave port until {g} the departure log."},{"id":"3.5","src":"Call your parents now; the ferry will move out of mobile range in a few minutes.","kw":"BEFORE","t":"Call your parents now {g} out of mobile range."},{"id":"3.6","src":"We started waiting for our travel update at three o’clock, and we will still be waiting at six.","kw":"BEEN","t":"By six o’clock, {g} our travel update for three hours."}]},{"n":4,"section":"GRAMMAR","type":"errcorr","title":"Find and correct the eight mistakes with verb tenses in the text.","sub":"Write each mistake in the left box and its correction in the right box (e.g. will to go → will go). You can list the eight mistakes in any order.","heading":"Our Baltic cruise: will everything go to plan?","paras":["Next month my cousin and I are going to spending two weeks on a Baltic cruise, although neither of us has ever been on a long sea voyage before. On Saturday morning we are boarding the ship in Helsinki, which is only a short flight from our hometown. Because our inside cabin is fairly small, we will to share one narrow wardrobe for the entire trip. Before the ship will head out to sea, the crew will give every passenger a full safety briefing on deck. At this time next Sunday, while our classmates are revising at home, we will be watch the sunrise from the top deck.","When our tour leader hands out the port maps on Monday morning, even the most inexperienced travellers will be knowing where the excursion coaches are parked. I expect the sea air will make us hungry, so we have already chosen the ship’s buffet restaurant for dinner. By the end of the first week, we will have spoke to passengers from at least a dozen different countries. By Friday evening, our cruise ship will be visiting four different capital cities along the northern coast. Unfortunately, our return connection involves a long wait, so by the time the midnight coach pulls up outside the terminal, we will sit in the tiny waiting room for five hours without a break. Still, by the time we unpack our souvenirs on Sunday afternoon, we will have collected enough memories to last all winter."],"items":[{"id":"4.1"},{"id":"4.2"},{"id":"4.3"},{"id":"4.4"},{"id":"4.5"},{"id":"4.6"},{"id":"4.7"},{"id":"4.8"}]},{"n":5,"section":"GRAMMAR","type":"verbs","italicCue":true,"title":"Complete the sentences with the present simple or a suitable future form of the verb given.","items":[{"id":"5.1","t":"As soon as the airline {g} the new boarding gate, we will walk straight over from the café.","cue":"announce"},{"id":"5.2","t":"Don’t worry — I promise I {g} to text you after our shuttle pulls into the resort.","cue":"not / forget"},{"id":"5.3","t":"Make sure you check the latest travel updates tomorrow before you {g} for the port.","cue":"set off"},{"id":"5.4","t":"When our overnight flight touches down in Reykjavik at five tomorrow morning, most of the city {g}.","cue":"still / sleep"},{"id":"5.5","t":"The excursion minibus won’t leave the hotel forecourt this afternoon until the last passenger {g}.","cue":"return"},{"id":"5.6","t":"By the time our delayed coach gets to the museum at six, the last guided tour {g}.","cue":"already / finish"},{"id":"5.7","t":"A crew member will scan each boarding pass as the passenger {g} onto the gangway.","cue":"step"}]},{"n":6,"section":"GRAMMAR","type":"verbs","wideInput":true,"title":"Complete the sentences with the future continuous, the future perfect simple or the future perfect continuous form of the verb given.","sub":"Decide first whether the sentence describes an action in progress at a future point, completed before it, or continuing up to it for a stated period. Watch out for state verbs and question or negative forms.","items":[{"id":"6.1","t":"We {g} on the open deck of the ferry this time next week, miles away from our weekday routine.","cue":"relax"},{"id":"6.2","t":"Don’t bother calling the lost property office before noon — the courier {g} our missing suitcases from the airport by then.","cue":"not / deliver"},{"id":"6.3","t":"Our aircraft {g} above the coastal runway for nearly forty minutes by the time the fog clears at nine.","cue":"circle"},{"id":"6.4","t":"Don’t look for us in the hotel dining room at eight tonight — we {g} dinner indoors on such a warm evening.","cue":"not / eat"},{"id":"6.5","t":"Captain Novak {g} an international airline pilot for exactly twenty-five years by the end of next month.","cue":"be"},{"id":"6.6","t":"What {g} at this time next Saturday — boarding your cruise ship or still packing your luggage?","cue":"you / do"},{"id":"6.7","t":"How long {g} for the Arctic voyage by the time the research vessel leaves port in November?","cue":"the team / prepare"}]},{"n":7,"section":"GRAMMAR","type":"chips_cloze","title":"Complete the text with the phrases in the box. Use each phrase only once. There are four extra phrases.","heading":"Countdown to the sky: Liam’s weekend at the spaceport","chips":[{"id":"c1","w":"will have been working"},{"id":"c2","w":"will have published"},{"id":"c3","w":"will have covered"},{"id":"c4","w":"am joining"},{"id":"c5","w":"am going to film"},{"id":"c6","w":"will rise"},{"id":"c7","w":"will have changed"},{"id":"c8","w":"starts"},{"id":"c9","w":"will be standing"},{"id":"c10","w":"will be working"},{"id":"c11","w":"have published"},{"id":"c12","w":"rises"},{"id":"c13","w":"will be covering"},{"id":"c14","w":"will become"}],"paras":["Next Friday morning I {7.1} a group of teenage science reporters for a three-day visit to the coastal spaceport, as the press office confirmed my pass yesterday. It is my first trip to a real launch site, so I have been reading every press update on the agency’s website all week. According to the official programme, the pre-launch briefing {7.2} at 08:30 on Saturday morning. I have not decided on the exact camera angles yet, although I {7.3} a short documentary about the launch for our online channel. At nine o’clock sharp on Saturday, hundreds of visitors {7.4} shoulder to shoulder along the observation terrace, staring silently at the pad. When the spacecraft {7.5} cleanly above the morning clouds, the roar from the engines will shake the glass behind us. By five past nine, the rocket {7.6} more than two hundred kilometres over the Atlantic Ocean. As soon as the mission controllers {7.7} the first set of test results, they will invite the student reporters to ask questions.","The chief designer, who used to fly supersonic aircraft, believes that reusable rockets are no longer an improbable dream. By the time this testing programme ends next autumn, her international research group {7.8} on the heat shield for nearly six years. By the time our generation turns forty, commercial voyages beyond the atmosphere {7.9} the way ordinary people think about long-distance travel. As far as I am concerned, fast, low-emission flights {7.10} the norm far sooner than most sceptics expect."],"items":[{"id":"7.1"},{"id":"7.2"},{"id":"7.3"},{"id":"7.4"},{"id":"7.5"},{"id":"7.6"},{"id":"7.7"},{"id":"7.8"},{"id":"7.9"},{"id":"7.10"}]}];
+var TOTAL = 50;
+var EX_NAMES = [
+  'Basic future forms',
+  'Future forms & time clauses',
+  'Key word transformations',
+  'Error correction',
+  'Future time clauses',
+  'Future continuous & perfect',
+  'Word-box cloze'
+];
+
+/* ================= SHA-256 (sync, pure JS) ================= */
+function sha256(str){
+  var K=[0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+  var H=[0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+  var s=unescape(encodeURIComponent(str)), bytes=[], i, j;
+  for(i=0;i<s.length;i++) bytes.push(s.charCodeAt(i));
+  var bitLen=bytes.length*8;
+  bytes.push(0x80);
+  while(bytes.length%64!==56) bytes.push(0);
+  var hi=Math.floor(bitLen/0x100000000), lo=bitLen>>>0;
+  bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);
+  var W=new Array(64);
+  function rotr(x,n){return (x>>>n)|(x<<(32-n));}
+  for(i=0;i<bytes.length;i+=64){
+    for(j=0;j<16;j++) W[j]=((bytes[i+4*j]<<24)|(bytes[i+4*j+1]<<16)|(bytes[i+4*j+2]<<8)|bytes[i+4*j+3])>>>0;
+    for(j=16;j<64;j++){
+      var s0=rotr(W[j-15],7)^rotr(W[j-15],18)^(W[j-15]>>>3);
+      var s1=rotr(W[j-2],17)^rotr(W[j-2],19)^(W[j-2]>>>10);
+      W[j]=(W[j-16]+s0+W[j-7]+s1)>>>0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(j=0;j<64;j++){
+      var S1=rotr(e,6)^rotr(e,11)^rotr(e,25), ch=(e&f)^(~e&g);
+      var t1=(h+S1+ch+K[j]+W[j])>>>0;
+      var S0=rotr(a,2)^rotr(a,13)^rotr(a,22), mj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+mj)>>>0;
+      h=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b;b=a;a=(t1+t2)>>>0;
+    }
+    H[0]=(H[0]+a)>>>0;H[1]=(H[1]+b)>>>0;H[2]=(H[2]+c)>>>0;H[3]=(H[3]+d)>>>0;
+    H[4]=(H[4]+e)>>>0;H[5]=(H[5]+f)>>>0;H[6]=(H[6]+g)>>>0;H[7]=(H[7]+h)>>>0;
+  }
+  var out='';
+  for(i=0;i<8;i++) out+=('00000000'+H[i].toString(16)).slice(-8);
+  return out;
+}
+
+/* ================= CHECKING ================= */
+function norm(s){
+  s=String(s==null?'':s);
+  s=s.replace(/[\u2018\u2019\u02bc\u00b4`]/g,"'").replace(/[\u201c\u201d\u00ab\u00bb]/g,'"')
+     .replace(/[\u2010\u2011\u2012\u2013\u2014\u2212]/g,'-').replace(/\u00a0/g,' ').toLowerCase();
+  s=s.replace(/\s+/g,' ').replace(/^\s+|\s+$/g,'');
+  s=s.replace(/[.,;:!?]+$/,'').replace(/^\s+|\s+$/g,'');
+  return s;
+}
+function cleanDisp(s){ return String(s==null?'':s).replace(/\s+/g,' ').replace(/^\s+|\s+$/g,''); }
+function words(n){ return n ? n.split(' ') : []; }
+function hashOf(id,n){ return sha256(SALT+':'+id+':'+n).slice(0,32); }
+function matchHash(id,n){ if(!n) return false; var list=KEY_HASHES[id]||[]; return list.indexOf(hashOf(id,n))>=0; }
+function matchTransform(id,val,kw){
+  var n=norm(val), w=words(n);
+  if(w.length<2||w.length>5) return false;
+  if(w.indexOf(kw.toLowerCase())<0) return false;
+  return matchHash(id,n);
+}
+function exOf(id){ return parseInt(String(id).split('.')[0],10); }
+var ITEM_INDEX={};
+(function(){ for(var e=0;e<DATA.length;e++) for(var i=0;i<DATA[e].items.length;i++) ITEM_INDEX[DATA[e].items[i].id]=DATA[e].items[i]; })();
+function itemById(id){ return ITEM_INDEX[id]; }
+function chipWord(cid){ var c=DATA[6].chips; for(var i=0;i<c.length;i++) if(c[i].id===cid) return c[i].w; return cid; }
+function optWord(id,oid){ var it=itemById(id); if(!it||!it.opts) return oid; for(var i=0;i<it.opts.length;i++) if(it.opts[i].id===oid) return it.opts[i].w; return oid; }
+function displayAnswer(id,val){
+  var ex=exOf(id);
+  if(ex===2) return optWord(id,val);
+  if(ex===7) return chipWord(val);
+  return cleanDisp(val);
+}
+function checkItem(id,val){
+  var ex=exOf(id), n=norm(val);
+  if(!n) return false;
+  if(ex===1||ex===2||ex===5||ex===6||ex===7) return matchHash(id,n);
+  if(ex===3) return matchTransform(id,val,itemById(id).kw);
+  return false;
+}
+function gradeFor(score){
+  if(score>=Math.ceil(TOTAL*0.81-1e-9)) return 5;
+  if(score>=Math.ceil(TOTAL*0.61-1e-9)) return 4;
+  if(score>=Math.ceil(TOTAL*0.41-1e-9)) return 3;
+  return 2;
+}
+function evaluate(ans){
+  var res={score:0, per:[], blank:0, wrong:[], ex4:null};
+  for(var e=0;e<DATA.length;e++){
+    var E=DATA[e];
+    if(E.type==='errcorr'){
+      var used=[false,false,false,false,false,false,false,false];
+      var ok4=0, blank4=0, bad4=[];
+      for(var r=1;r<=8;r++){
+        var rm=ans['4.'+r+'_m'], rf=ans['4.'+r+'_f'];
+        var nm=norm(rm), nf=norm(rf);
+        if(!nm && !nf){ blank4++; continue; }
+        if(!nm || !nf){
+          bad4.push({row:r, m:cleanDisp(rm), f:cleanDisp(rf), partial:true});
+          continue;
+        }
+        var pair=nm+'|'+nf, matched=false, isDup=false;
+        for(var s=0;s<8;s++){
+          if(matchHash('4.'+(s+1), pair)){
+            if(!used[s]){ used[s]=true; ok4++; matched=true; break; }
+            else { isDup=true; }
+          }
+        }
+        if(!matched) bad4.push({row:r, m:cleanDisp(rm), f:cleanDisp(rf), dup:isDup});
+      }
+      res.per.push([ok4,8]); res.score+=ok4; res.blank+=blank4;
+      if(ok4<8) res.ex4={ok:ok4, missed:8-ok4, blankRows:blank4, badRows:bad4};
+      continue;
+    }
+    var ok=0, its=E.items;
+    for(var i=0;i<its.length;i++){
+      var id=its[i].id, v=ans[id];
+      var empty=!(v!=null && norm(v));
+      if(empty){ res.blank++; res.wrong.push({id:id,ex:e,blank:true}); continue; }
+      if(checkItem(id,v)) ok++; else res.wrong.push({id:id,ex:e,val:displayAnswer(id,v)});
+    }
+    res.per.push([ok,its.length]); res.score+=ok;
+  }
+  res.pct=Math.round(res.score/TOTAL*100);
+  res.grade=gradeFor(res.score);
+  return res;
+}
+function clip(s,lim){ return s.length>lim ? s.slice(0,lim-24)+'\n\u2026 (отчёт обрезан)' : s; }
+function scoreLine(r){ return r.score+' / '+TOTAL+' ('+r.pct+'%) \u2014 оценка '+r.grade; }
+function errorsReport(r){
+  var L=['ТЕСТ: '+CONFIG.TITLE];
+  var p=[]; for(var i=0;i<r.per.length;i++) p.push('\u2116'+(i+1)+': '+r.per[i][0]+'/'+r.per[i][1]);
+  L.push('ПО ЗАДАНИЯМ: '+p.join(' \u00b7 '));
+  L.push('БЕЗ ОТВЕТА: '+r.blank);
+  L.push('');
+  var totalWrong = TOTAL - r.score;
+  if(totalWrong===0){ L.push('ОШИБКИ: нет ('+TOTAL+' из '+TOTAL+')'); return clip(L.join('\n'),CONFIG.ERR_LIMIT); }
+  L.push('ОШИБКИ ('+totalWrong+' из '+TOTAL+'):');
+  var byEx={};
+  for(var k=0;k<r.wrong.length;k++){
+    var w=r.wrong[k];
+    if(!byEx[w.ex]) byEx[w.ex]=[];
+    byEx[w.ex].push(w);
+  }
+  for(var e=0;e<DATA.length;e++){
+    if(e===3){
+      if(r.ex4){
+        L.push('Ex. 4 ('+EX_NAMES[3]+' \u2014 '+r.ex4.ok+'/8):');
+        for(var b=0;b<r.ex4.badRows.length;b++){
+          var br=r.ex4.badRows[b];
+          if(br.partial){
+            L.push('  стр. '+br.row+': '+(br.m?'\u00ab'+br.m+'\u00bb':'нет ошибки')+' \u2192 '+(br.f?'\u00ab'+br.f+'\u00bb':'нет исправления'));
+          } else {
+            L.push('  стр. '+br.row+': \u00ab'+br.m+'\u00bb \u2192 \u00ab'+br.f+'\u00bb'+(br.dup?' (дубль)':''));
+          }
+        }
+        L.push('  не найдено / неверно: '+r.ex4.missed+' из 8'+(r.ex4.blankRows?' (пустых строк: '+r.ex4.blankRows+')':''));
+      }
+      continue;
+    }
+    if(!byEx[e]) continue;
+    L.push('Ex. '+(e+1)+' ('+EX_NAMES[e]+'):');
+    for(var j=0;j<byEx[e].length;j++){
+      var item=byEx[e][j];
+      L.push('  '+item.id+' '+(item.blank?'нет ответа':'\u00ab'+item.val+'\u00bb'));
+    }
+  }
+  return clip(L.join('\n'),CONFIG.ERR_LIMIT);
+}
+
+/* ================= ENVIRONMENT ================= */
+var HAS_FINE = !!(window.matchMedia && window.matchMedia('(pointer: fine)').matches);
+var HAS_COARSE = !!(window.matchMedia && window.matchMedia('(pointer: coarse)').matches);
+var PRIMARY_TOUCH = HAS_COARSE && !HAS_FINE;
+var SCR_MIN = Math.min(screen.width||0, screen.height||0);
+var IS_PHONE = PRIMARY_TOUCH && SCR_MIN < 600;
+var DEVICE = !PRIMARY_TOUCH ? 'Desktop' : (IS_PHONE ? 'Phone' : 'Tablet');
+function detectOS(){
+  var ua=navigator.userAgent||'', pf=navigator.platform||'';
+  if(/HarmonyOS|OpenHarmony/i.test(ua)) return 'Huawei';
+  if(/Android/i.test(ua)) return /HUAWEI|HONOR/i.test(ua)?'Android / Huawei':'Android';
+  if(/iPad/.test(ua)||(/Macintosh/.test(ua)&&(navigator.maxTouchPoints||0)>1)) return 'iPad';
+  if(/iPhone|iPod/.test(ua)) return 'iPhone';
+  if(/Windows/i.test(ua)) return 'Windows';
+  if(/Mac/i.test(pf)||/Macintosh/.test(ua)) return 'macOS';
+  if(/CrOS/.test(ua)) return 'ChromeOS';
+  if(/Linux/i.test(ua)) return 'Linux';
+  return 'другая ОС';
+}
+function detectBrowser(){
+  var ua=navigator.userAgent||'';
+  if(/YaBrowser/.test(ua)) return 'Яндекс Браузер';
+  if(/HuaweiBrowser/.test(ua)) return 'Huawei Browser';
+  if(/SamsungBrowser/.test(ua)) return 'Samsung Internet';
+  if(/Edg\//.test(ua)) return 'Edge';
+  if(/OPR\//.test(ua)) return 'Opera';
+  if(/Firefox|FxiOS/.test(ua)) return 'Firefox';
+  if(/CriOS|Chrome/.test(ua)) return 'Chrome';
+  if(/Safari/.test(ua)) return 'Safari';
+  return 'другой браузер';
+}
+function deviceRu(){
+  if(DEVICE==='Desktop') return 'компьютер';
+  if(DEVICE==='Tablet') return 'планшет';
+  return 'телефон';
+}
+
+/* ================= STATE ================= */
+function lsGet(k){ try{ var v=localStorage.getItem(k); return v?JSON.parse(v):null; }catch(e){ return null; } }
+function lsSet(k,v){ try{ localStorage.setItem(k,JSON.stringify(v)); }catch(e){} }
+function lsDel(k){ try{ localStorage.removeItem(k); }catch(e){} }
+var S=null, TESTING=false, tickTimer=null;
+function newState(){
+  return { started:false, student:{first:'',surname:'',group:''}, ex:0, ans:{}, orders:{},
+    session:Math.random().toString(16).slice(2,8), startedAt:0, screenStart:0, times:[0,0,0,0,0,0,0],
+    away:[], pasteN:0, copyN:0, printN:0, hotkeyN:0, burstN:0, burstTouchN:0, splitN:0, devtoolsN:0,
+    splitState:false, devState:false, reloads:0, gaps:[], lastSeen:0, warned:false, finished:false, auto:false, finishedAt:0 };
+}
+function save(){ if(S){ S.lastSeen=Date.now(); lsSet(CONFIG.PROG_KEY,S); } }
+
+/* stable per-session shuffle */
+function shuffled(arr){ var a=arr.slice(); for(var i=a.length-1;i>0;i--){ var j=Math.floor(Math.random()*(i+1)); var t=a[i]; a[i]=a[j]; a[j]=t; } return a; }
+function orderFor(key,ids,fixLast){
+  if(S.orders[key] && S.orders[key].length===ids.length) return S.orders[key];
+  var o = fixLast ? shuffled(ids.slice(0,-1)).concat([ids[ids.length-1]]) : shuffled(ids);
+  S.orders[key]=o; save(); return o;
+}
+
+/* ================= DOM HELPERS ================= */
+var $=function(id){ return document.getElementById(id); };
+var app=$('app');
+function esc(s){ return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;'); }
+var INATTR='spellcheck="false" autocomplete="off" autocorrect="off" autocapitalize="off" data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false"';
+function inputHtml(id,cls,label,ph){
+  return '<input type="text" class="'+cls+'" data-id="'+id+'" id="in_'+id.replace(/\./g,'_')+'" aria-label="'+esc(label)+'"'+(ph?' placeholder="'+esc(ph)+'"':'')+' '+INATTR+' value="'+esc(S.ans[id]||'')+'">';
+}
+function show(id,on){ $(id).classList[on?'remove':'add']('hidden'); }
+function pad(n){ return (n<10?'0':'')+n; }
+function fmtClock(t){ var d=new Date(t); return pad(d.getHours())+':'+pad(d.getMinutes()); }
+function fmtDay(t){ var d=new Date(t); return pad(d.getDate())+'.'+pad(d.getMonth()+1)+'.'+d.getFullYear(); }
+function fmtDate(t){ return fmtDay(t)+', '+fmtClock(t); }
+function fmtDur(ms){ var s=Math.round(ms/1000), m=Math.floor(s/60), r=s%60; return m+'м '+(m>0?pad(r):r)+'с'; }
+
+/* modal */
+var modalClose=null;
+function openModal(html,onClose){ $('modal').innerHTML=html; show('overlay',true); modalClose=onClose||null; var b=$('modal').querySelector('button'); if(b) b.focus(); }
+function closeModal(){ show('overlay',false); $('modal').innerHTML=''; var f=modalClose; modalClose=null; if(f) f(); }
+document.addEventListener('keydown',function(e){ if((e.key==='Escape'||e.key==='Esc') && !$('overlay').classList.contains('hidden')) closeModal(); });
+
+/* ================= SCREENS ================= */
+function screenStart(){
+  TESTING=false; show('topbar',false); show('footbar',false);
+  app.innerHTML=
+   '<div class="card noselect"><div class="tb-sub">Unit 3 \u00b7 B2 Higher \u00b7 Variant 1</div><h1>Grammar Test \u2014 Future Tenses</h1>'+
+   '<p>7 exercises \u00b7 50 points \u00b7 <b>50 minutes</b></p>'+
+   '<div class="note"><b>Before you start, please read:</b><ul class="rules">'+
+   '<li>You will see <b>one exercise at a time</b>. You can change answers inside an exercise, but you <b>cannot go back</b> to a previous exercise.</li>'+
+   '<li>The timer starts when you press <b>Start the test</b>. Reloading the page does not stop it. When the time is up, your answers are sent automatically.</li>'+
+   '<li><b>Spelling and verb forms are checked strictly.</b> Check every letter and apostrophe before you move on.</li>'+
+   '<li>Stay on this page. Leaving the page, copying, pasting and printing are recorded.</li>'+
+   '<li>You can take the test <b>only once</b>. You will not see your score at the end \u2014 your teacher will tell you.</li></ul></div></div>'+
+   '<div class="card"><h2>Your details</h2>'+
+   '<label class="fl" for="f_first">First name</label><input class="txt" id="f_first" type="text" '+INATTR+'>'+
+   '<label class="fl" for="f_sur">Surname</label><input class="txt" id="f_sur" type="text" '+INATTR+'>'+
+   '<label class="fl" for="f_grp">Group / class</label><input class="txt" id="f_grp" type="text" '+INATTR+'>'+
+   '<div class="err" id="f_err"></div>'+
+   '<button class="btn wide" id="startBtn" type="button">Start the test</button></div>';
+  $('startBtn').onclick=function(){
+    var f=$('f_first').value.replace(/\s+/g,' ').trim(), s=$('f_sur').value.replace(/\s+/g,' ').trim(), g=$('f_grp').value.replace(/\s+/g,' ').trim();
+    if(!f||!s||!g){ $('f_err').textContent='Please fill in your first name, surname and group.'; return; }
+    S=newState(); S.student={first:f,surname:s,group:g}; S.started=true; S.startedAt=Date.now(); S.screenStart=S.startedAt;
+    save(); beginTest();
+  };
+}
+
+function beginTest(){
+  TESTING=true; show('topbar',true); show('footbar',true);
+  startMonitors(); renderEx(); tick();
+  if(tickTimer) clearInterval(tickTimer);
+  tickTimer=setInterval(tick,1000);
+}
+
+function gapLabel(id){ return '('+id.split('.')[1]+')'; }
+function ids(E){ return E.items.map(function(x){return x.id;}); }
+
+function renderEx(){
+  var E=DATA[S.ex], h='';
+  $('exind').textContent='Exercise '+(S.ex+1)+' of '+DATA.length;
+  $('prog').style.width=(S.ex/DATA.length*100)+'%';
+  $('nextBtn').textContent = S.ex<DATA.length-1 ? 'Next exercise \u2192' : 'Finish and submit';
+  h+='<div id="banners"></div><div class="section noselect">'+E.section+'</div>';
+  h+='<div class="card"><h2 class="noselect">'+E.n+' \u00a0'+esc(E.title)+'</h2>';
+  if(E.sub) h+='<p class="subnote noselect">'+esc(E.sub)+'</p>';
+
+  if(E.type==='verbs'){
+    var o=orderFor('ex'+E.n,ids(E),false);
+    var inCls=E.wideInput?'gap wide':'gap';
+    var cueCls=E.italicCue?'cue it':'cue';
+    for(var i=0;i<o.length;i++){
+      var it=itemById(o[i]), parts=it.t.split('{g}');
+      h+='<div class="item"><div class="num noselect">'+(i+1)+'</div><div class="body"><span class="noselect">'+esc(parts[0])+'</span>'+
+         inputHtml(it.id,inCls,'Exercise '+E.n+' sentence '+(i+1))+
+         '<span class="noselect">'+esc(parts[1])+' <span class="'+cueCls+'">('+esc(it.cue)+')</span></span></div></div>';
+    }
+  } else if(E.type==='mcq'){
+    var o2=orderFor('ex2',ids(E),false);
+    var lets=['a','b','c'];
+    for(var k=0;k<o2.length;k++){
+      var it2=itemById(o2[k]), p2=it2.t.split('{g}');
+      var oo=orderFor('ex2o_'+it2.id,it2.opts.map(function(x){return x.id;}),false);
+      h+='<div class="item"><div class="num noselect">'+(k+1)+'</div><div class="body"><div class="noselect">'+
+         esc(p2[0])+'<span class="blank-mark" aria-hidden="true"></span>'+esc(p2[1])+'</div><div class="pills" role="radiogroup" aria-label="Sentence '+(k+1)+'">';
+      for(var op=0;op<oo.length;op++){
+        var oid=oo[op], sel=(S.ans[it2.id]===oid);
+        h+='<button type="button" class="pill'+(sel?' sel':'')+'" data-mcq="'+it2.id+'" data-opt="'+oid+'" aria-pressed="'+(sel?'true':'false')+'">'+
+           '<span class="pl">'+lets[op]+'</span> <span class="pt">'+esc(optWord(it2.id,oid))+'</span></button>';
+      }
+      h+='</div></div></div>';
+    }
+  } else if(E.type==='transform'){
+    var o3=orderFor('ex3',ids(E),false);
+    h+='<div class="example noselect"><b>Example (0):</b> '+esc(E.example.src)+'<br><span class="kw">'+E.example.kw+'</span><br>'+E.example.tgt+'</div>';
+    for(var m=0;m<o3.length;m++){
+      var it3=itemById(o3[m]), p3=it3.t.split('{g}');
+      h+='<div class="item"><div class="num noselect">'+(m+1)+'</div><div class="body"><p class="src noselect">'+esc(it3.src)+'</p><span class="kw noselect">'+it3.kw+'</span>'+
+         '<p class="tgt"><span class="noselect">'+esc(p3[0])+'</span>'+inputHtml(it3.id,'gap wide','Transformation '+(m+1))+'<span class="noselect">'+esc(p3[1])+'</span></p>'+
+         '<div class="wc noselect" id="wc_'+it3.id.replace(/\./g,'_')+'"></div></div></div>';
+    }
+  } else if(E.type==='errcorr'){
+    h+='<div class="text noselect"><h3>'+esc(E.heading)+'</h3>';
+    for(var q=0;q<E.paras.length;q++) h+='<p>'+esc(E.paras[q])+'</p>';
+    h+='</div>';
+    h+='<div class="err-hdr noselect"><div></div><div>Mistake from the text</div><div></div><div>Correction</div></div>';
+    for(var r=1;r<=8;r++){
+      h+='<div class="err-row"><div class="num noselect">'+r+'</div>'+
+         inputHtml('4.'+r+'_m','ef','Mistake '+r,'Mistake '+r)+
+         '<div class="err-arr noselect">\u2192</div>'+
+         inputHtml('4.'+r+'_f','ef','Correction '+r,'Correction '+r)+'</div>';
+    }
+  } else if(E.type==='chips_cloze'){
+    var co=orderFor('ex7chips',E.chips.map(function(c){return c.id;}),false);
+    h+='<div class="wordbox noselect" id="wordbox">';
+    for(var c=0;c<co.length;c++) h+='<span class="chip" data-chip="'+co[c]+'">'+esc(chipWord(co[c]))+'</span>';
+    h+='</div><div class="text cloze noselect"><h3>'+esc(E.heading)+'</h3>';
+    for(var z=0;z<E.paras.length;z++){
+      var txt=esc(E.paras[z]).replace(/\{(7\.\d+)\}/g,function(_,gid){
+        return '<button type="button" class="gap-btn" data-gap="'+gid+'"></button>';
+      });
+      h+='<p>'+txt+'</p>';
+    }
+    h+='</div>';
+  }
+
+  h+='</div>';
+  app.innerHTML=h;
+  wireInputs();
+  if(E.type==='chips_cloze') refreshChips();
+  if(E.type==='transform') for(var w=0;w<E.items.length;w++) updateWC(E.items[w].id);
+  updateCount();
+  window.scrollTo(0,0);
+}
+
+var lastLen={};
+function wireInputs(){
+  var ins=app.querySelectorAll('input[data-id]');
+  for(var i=0;i<ins.length;i++){
+    (function(inp){
+      var id=inp.getAttribute('data-id'); lastLen[id]=inp.value.length;
+      inp.addEventListener('input',function(){
+        var d=inp.value.length-(lastLen[id]||0);
+        if(d>=CONFIG.BURST_CHARS){ if(PRIMARY_TOUCH) S.burstTouchN++; else S.burstN++; }
+        lastLen[id]=inp.value.length;
+        S.ans[id]=inp.value; save(); updateCount();
+        if(exOf(id)===3) updateWC(id);
+      });
+      inp.addEventListener('keydown',function(e){
+        if(e.key==='Enter'){
+          e.preventDefault();
+          var all=app.querySelectorAll('input[data-id]');
+          for(var k=0;k<all.length;k++) if(all[k]===inp && all[k+1]){ all[k+1].focus(); break; }
+        }
+      });
+    })(ins[i]);
+  }
+  var pills=app.querySelectorAll('.pill[data-mcq]');
+  for(var p=0;p<pills.length;p++){
+    pills[p].onclick=function(){
+      var id=this.getAttribute('data-mcq'), oid=this.getAttribute('data-opt');
+      S.ans[id]=oid; save();
+      var sibs=app.querySelectorAll('.pill[data-mcq="'+id+'"]');
+      for(var s=0;s<sibs.length;s++){
+        var on=(sibs[s].getAttribute('data-opt')===oid);
+        sibs[s].classList[on?'add':'remove']('sel');
+        sibs[s].setAttribute('aria-pressed',on?'true':'false');
+      }
+      updateCount();
+    };
+  }
+  var gb=app.querySelectorAll('.gap-btn');
+  for(var g=0;g<gb.length;g++) gb[g].onclick=function(){ openPicker(this.getAttribute('data-gap')); };
+}
+function updateWC(id){
+  var el=$('wc_'+id.replace(/\./g,'_')); if(!el) return;
+  var n=words(norm(S.ans[id]||'')).length;
+  el.className='wc noselect'+(n===0?'':(n>=2&&n<=5?' ok':' bad'));
+  el.textContent = n===0 ? 'Use 2\u20135 words' : n+(n===1?' word':' words')+(n>=2&&n<=5?' \u2713':' \u2014 use 2\u20135 words');
+}
+function partialErrRows(){
+  var p=0;
+  for(var r=1;r<=8;r++){
+    var hm=!!norm(S.ans['4.'+r+'_m']), hf=!!norm(S.ans['4.'+r+'_f']);
+    if((hm && !hf) || (!hm && hf)) p++;
+  }
+  return p;
+}
+function answeredIn(E){
+  if(E.type==='errcorr'){
+    var c4=0;
+    for(var r=1;r<=8;r++) if(norm(S.ans['4.'+r+'_m']) && norm(S.ans['4.'+r+'_f'])) c4++;
+    return c4;
+  }
+  var c=0;
+  for(var i=0;i<E.items.length;i++){ var v=S.ans[E.items[i].id]; if(v!=null && norm(v)) c++; }
+  return c;
+}
+function updateCount(){
+  var E=DATA[S.ex];
+  $('count').textContent='Answered '+answeredIn(E)+' of '+E.items.length;
+}
+
+/* Ex 7 picker */
+function usedChips(){
+  var u={}, its=DATA[6].items;
+  for(var i=0;i<its.length;i++){ var v=S.ans[its[i].id]; if(v) u[v]=its[i].id; }
+  return u;
+}
+function refreshChips(){
+  var u=usedChips(), ch=app.querySelectorAll('.chip');
+  for(var i=0;i<ch.length;i++) ch[i].classList[u[ch[i].getAttribute('data-chip')]?'add':'remove']('used');
+  var gb=app.querySelectorAll('.gap-btn');
+  for(var g=0;g<gb.length;g++){
+    var gid=gb[g].getAttribute('data-gap'), v=S.ans[gid];
+    gb[g].className='gap-btn'+(v?' filled':'');
+    gb[g].innerHTML='<b>'+gapLabel(gid)+'</b> '+(v?esc(chipWord(v)):'<span class="ph">tap to choose</span>');
+    gb[g].setAttribute('aria-label','Gap '+gapLabel(gid)+(v?': '+chipWord(v):': empty'));
+  }
+}
+function openPicker(gid){
+  var u=usedChips(), cur=S.ans[gid]||'', co=S.orders.ex7chips;
+  var h='<h3>Gap '+gapLabel(gid)+' \u2014 choose a phrase</h3><div class="picks">';
+  for(var i=0;i<co.length;i++){
+    var cid=co[i]; if(u[cid] && cid!==cur) continue;
+    h+='<button type="button" class="pick'+(cid===cur?' cur':'')+'" data-c="'+cid+'">'+esc(chipWord(cid))+'</button>';
+  }
+  h+='</div><div class="mbtns">'+(cur?'<button type="button" class="btn sec" id="pkClear">Clear this gap</button>':'')+'<button type="button" class="btn sec" id="pkCancel">Cancel</button></div>';
+  openModal(h,function(){ var b=app.querySelector('.gap-btn[data-gap="'+gid+'"]'); if(b) b.focus(); });
+  var ps=$('modal').querySelectorAll('.pick');
+  for(var p=0;p<ps.length;p++) ps[p].onclick=function(){ S.ans[gid]=this.getAttribute('data-c'); save(); refreshChips(); updateCount(); closeModal(); };
+  if($('pkClear')) $('pkClear').onclick=function(){ delete S.ans[gid]; save(); refreshChips(); updateCount(); closeModal(); };
+  $('pkCancel').onclick=closeModal;
+}
+
+/* navigation (strictly one-way) */
+$('nextBtn').onclick=function(){
+  var E=DATA[S.ex], miss=E.items.length-answeredIn(E), last=S.ex===DATA.length-1;
+  var msg = last ? 'Submit your test now? You will not be able to change your answers.' : 'Go to Exercise '+(S.ex+2)+'? You will <b>not</b> be able to come back to Exercise '+(S.ex+1)+'.';
+  if(miss>0) msg+='<br><br><span style="color:var(--danger);font-weight:600">You have '+miss+' unanswered '+(miss===1?'item':'items')+' in this exercise.</span>';
+  if(E.type==='errcorr'){
+    var part=partialErrRows();
+    if(part>0) msg+='<br><span style="color:var(--warn);font-weight:600">'+part+(part===1?' row has':' rows have')+' only one box filled (both Mistake and Correction are needed for a mark).</span>';
+  }
+  openModal('<h3>'+(last?'Finish the test':'Next exercise')+'</h3><p>'+msg+'</p><div class="mbtns"><button type="button" class="btn sec" id="mNo">Stay here</button><button type="button" class="btn" id="mYes">'+(last?'Submit':'Continue')+'</button></div>');
+  $('mNo').onclick=closeModal;
+  $('mYes').onclick=function(){ closeModal(); goNext(); };
+};
+function closeScreenTime(){ var now=Date.now(); S.times[S.ex]+=Math.max(0,now-S.screenStart); S.screenStart=now; }
+function goNext(){
+  closeScreenTime();
+  if(S.ex<DATA.length-1){ S.ex++; save(); renderEx(); }
+  else finish(false);
+}
+
+/* timer */
+function remaining(){ return S.startedAt+CONFIG.MINUTES*60000-Date.now(); }
+function tick(){
+  if(!S||!TESTING) return;
+  var r=remaining();
+  if(r<=0){ $('timer').textContent='0:00'; finish(true); return; }
+  var s=Math.ceil(r/1000);
+  $('timer').textContent=Math.floor(s/60)+':'+pad(s%60);
+  var low=r<=CONFIG.WARN_MINUTES*60000;
+  $('timer').classList[low?'add':'remove']('low');
+  if(low && !S.warned){ S.warned=true; save(); banner('warn','5 minutes left. Your answers will be sent automatically when the time is up.',10000); }
+  if(Date.now()-S.lastSeen>5000) save();
+}
+function banner(kind,text,ms){
+  var b=$('banners'); if(!b) return;
+  var d=document.createElement('div'); d.className='banner '+kind+' noselect'; d.setAttribute('role','alert'); d.textContent=text;
+  b.appendChild(d); setTimeout(function(){ if(d.parentNode) d.parentNode.removeChild(d); },ms||6000);
+}
+
+/* ================= INTEGRITY MONITORS ================= */
+var monitorsOn=false, awayStart=0, unloading=false, baseDPR=window.devicePixelRatio||1;
+function goAway(){ if(!TESTING||awayStart) return; awayStart=Date.now(); }
+function comeBack(){
+  if(!awayStart) return;
+  var dur=Date.now()-awayStart, at=awayStart; awayStart=0;
+  if(unloading||!TESTING) return;
+  if(dur>=CONFIG.AWAY_MIN_MS){ S.away.push({at:at,dur:dur}); save(); banner('danger','You left the test page. This has been recorded.',7000); }
+}
+var lastWinW = window.innerWidth || 0;
+function isPhysLandscape(){
+  if(screen.orientation && screen.orientation.type) return screen.orientation.type.indexOf('landscape')===0;
+  if(typeof window.orientation==='number') return Math.abs(window.orientation)===90;
+  return false;
+}
+function checkSplit(fromResize){
+  if(!TESTING||IS_PHONE) return;
+  var curW = window.innerWidth || 0;
+  if(fromResize && Math.abs(curW - lastWinW) < 20) return;
+  lastWinW = curW;
+  var narrow;
+  if(!PRIMARY_TOUCH){
+    var aw = screen.availWidth || screen.width;
+    narrow = aw>0 && curW <= aw*0.65;
+  } else {
+    var sw = isPhysLandscape() ? Math.max(screen.width,screen.height) : Math.min(screen.width,screen.height);
+    narrow = sw>0 && curW <= sw*0.75;
+  }
+  if(narrow && !S.splitState){ S.splitN++; S.splitState=true; save(); }
+  else if(!narrow && S.splitState){ S.splitState=false; save(); }
+}
+function checkDevtools(){
+  if(!TESTING||PRIMARY_TOUCH) return;
+  if((window.devicePixelRatio||1)!==baseDPR) return;
+  var open = (window.outerWidth-window.innerWidth>180) || (window.outerHeight-window.innerHeight>180);
+  if(open && !S.devState){ S.devtoolsN++; S.devState=true; save(); }
+  else if(!open && S.devState){ S.devState=false; save(); }
+}
+function startMonitors(){
+  if(monitorsOn) return; monitorsOn=true;
+  document.addEventListener('visibilitychange',function(){ if(document.visibilityState==='hidden') goAway(); else comeBack(); });
+  if(!PRIMARY_TOUCH){ window.addEventListener('blur',goAway); window.addEventListener('focus',comeBack); }
+  window.addEventListener('pagehide',function(){ unloading=true; if(S&&TESTING) save(); });
+  window.addEventListener('pageshow',function(){ unloading=false; });
+  var rt=null;
+  window.addEventListener('resize',function(){ clearTimeout(rt); rt=setTimeout(function(){ checkSplit(true); },400); });
+  window.addEventListener('orientationchange',function(){ clearTimeout(rt); rt=setTimeout(function(){ checkSplit(false); },500); });
+  setTimeout(function(){ checkSplit(false); },600);
+  setInterval(checkDevtools,2000);
+}
+function block(e){ if(TESTING){ e.preventDefault(); return true; } return false; }
+document.addEventListener('paste',function(e){ if(block(e)){ S.pasteN++; save(); banner('warn','Pasting is not allowed. This has been recorded.'); } },true);
+document.addEventListener('drop',function(e){ if(block(e)){ S.pasteN++; save(); } },true);
+document.addEventListener('beforeinput',function(e){ if(TESTING && (e.inputType==='insertFromPaste'||e.inputType==='insertFromDrop'||e.inputType==='insertFromYank'||e.inputType==='insertFromPasteAsQuotation')){ e.preventDefault(); S.pasteN++; save(); } },true);
+document.addEventListener('copy',function(e){ if(block(e)){ S.copyN++; save(); } },true);
+document.addEventListener('cut',function(e){ if(block(e)){ S.copyN++; save(); } },true);
+document.addEventListener('dragstart',function(e){ block(e); },true);
+document.addEventListener('contextmenu',function(e){ block(e); },true);
+window.addEventListener('beforeprint',function(){ if(TESTING){ S.printN++; save(); } });
+document.addEventListener('keydown',function(e){
+  if(!TESTING) return;
+  var k=(e.key||'').toLowerCase(), mod=e.ctrlKey||e.metaKey;
+  var code=e.code||'';
+  if(k==='f12'){ e.preventDefault(); S.hotkeyN++; save(); return; }
+  if(mod && !e.shiftKey && !e.altKey){
+    if(k==='v'||code==='KeyV'){ e.preventDefault(); S.pasteN++; save(); banner('warn','Pasting is not allowed. This has been recorded.'); return; }
+    if(k==='c'||k==='x'||code==='KeyC'||code==='KeyX'){ e.preventDefault(); S.copyN++; save(); return; }
+    if(k==='p'||code==='KeyP'){ e.preventDefault(); S.printN++; save(); return; }
+    if(k==='s'||k==='u'||code==='KeyS'||code==='KeyU'){ e.preventDefault(); S.hotkeyN++; save(); return; }
+  }
+  if(e.ctrlKey && e.shiftKey && (code==='KeyI'||code==='KeyJ'||code==='KeyC')){ e.preventDefault(); S.hotkeyN++; save(); return; }
+  if(e.metaKey && e.altKey && (code==='KeyI'||code==='KeyJ'||code==='KeyC'||code==='KeyU')){ e.preventDefault(); S.hotkeyN++; save(); return; }
+},true);
+
+function ruPl(n,one,few,many){ var a=n%10, b=n%100; if(a===1&&b!==11) return one; if(a>=2&&a<=4&&(b<12||b>14)) return few; return many; }
+function raz(n){ return n+' '+ruPl(n,'раз','раза','раз'); }
+function integrityReport(){
+  var flags = S.away.length + S.pasteN + S.copyN + S.printN + S.hotkeyN + S.burstN + S.splitN + S.devtoolsN + (S.reloads>=2?1:0);
+  var L=[];
+  if(flags===0){
+    L.push('ИТОГ: Нарушений не замечено.');
+  } else if(flags<=2){
+    L.push('ИТОГ: Есть мелкие замечания ('+flags+' '+ruPl(flags,'замечание','замечания','замечаний')+') \u2014 стоит взглянуть.');
+  } else {
+    L.push('ИТОГ: Высокий риск списывания ('+flags+' '+ruPl(flags,'замечание','замечания','замечаний')+') \u2014 нужна проверка учителя.');
+  }
+
+  var ev=[];
+  if(S.away.length){
+    var parts=[];
+    for(var a=0;a<S.away.length && a<CONFIG.AWAY_LIST_MAX;a++) parts.push('в '+fmtClock(S.away[a].at)+' (на '+Math.round(S.away[a].dur/1000)+' с)');
+    var aw='\u2022 Уходил со страницы теста (в другую вкладку, программу или сворачивал браузер): '+raz(S.away.length)+' \u2014 '+parts.join(', ');
+    if(S.away.length>CONFIG.AWAY_LIST_MAX) aw+=' \u2026 и ещё '+(S.away.length-CONFIG.AWAY_LIST_MAX);
+    ev.push(aw);
+  }
+  if(S.splitN){
+    ev.push('\u2022 Делил экран пополам или сужал окно браузера (мог открыть переводчик или шпаргалку рядом с тестом): '+raz(S.splitN));
+  }
+  if(S.pasteN){
+    ev.push('\u2022 Пытался вставить готовый текст в поле ответа (например, из переводчика или заметок): '+raz(S.pasteN)+' \u2014 заблокировано');
+  }
+  if(S.copyN){
+    ev.push('\u2022 Пытался скопировать текст задания (обычно так делают, чтобы перевести вопрос или отправить его в нейросеть): '+raz(S.copyN)+' \u2014 заблокировано');
+  }
+  if(S.burstN){
+    ev.push('\u2022 Ответ появился мгновенно, без печати буква за буквой (похоже на расширение-подсказку, автозаполнение или обход запрета вставки): '+raz(S.burstN));
+  }
+  if(S.devtoolsN){
+    ev.push('\u2022 Открывал панель разработчика в браузере (пытался заглянуть внутрь кода страницы): '+raz(S.devtoolsN));
+  }
+  if(S.hotkeyN){
+    ev.push('\u2022 Нажимал клавиши для сохранения страницы или просмотра кода (F12, Ctrl+U, Ctrl+S): '+raz(S.hotkeyN)+' \u2014 заблокировано');
+  }
+  if(S.printN){
+    ev.push('\u2022 Пытался распечатать тест или сохранить его как PDF: '+raz(S.printN)+' \u2014 заблокировано');
+  }
+  if(S.reloads>=2){
+    var rl='\u2022 Несколько раз обновлял страницу во время теста: '+raz(S.reloads);
+    if(S.gaps.length){ var gp=[]; for(var g=0;g<S.gaps.length && g<10;g++) gp.push('в '+fmtClock(S.gaps[g].at)+' на '+Math.round(S.gaps[g].dur/1000)+' с'); rl+=' (пропадал '+gp.join(', ')+')'; }
+    ev.push(rl);
+  }
+  if(ev.length){
+    L.push('');
+    L.push('ЧТО ПОДОЗРИТЕЛЬНОГО ДЕЛАЛ УЧЕНИК:');
+    for(var k=0;k<ev.length;k++) L.push(ev[k]);
+  }
+  if(S.reloads===1){
+    var g1='';
+    if(S.gaps.length) g1=' (перерыв '+Math.round(S.gaps[0].dur/1000)+' с в '+fmtClock(S.gaps[0].at)+')';
+    L.push('');
+    L.push('Примечание: ученик 1 раз обновил страницу во время теста'+g1+' \u2014 само по себе не считается нарушением.');
+  }
+
+  L.push('');
+  var usedMin=Math.round((S.finishedAt-S.startedAt)/60000);
+  var usedTxt=usedMin<1?'меньше 1 мин':(Math.min(usedMin,CONFIG.MINUTES)+' мин');
+  L.push('Время: '+fmtDay(S.startedAt)+', с '+fmtClock(S.startedAt)+' до '+fmtClock(S.finishedAt)+' ('+usedTxt+' из '+CONFIG.MINUTES+')'+(S.auto?' \u2014 время вышло, тест отправлен автоматически':''));
+  var t=[]; for(var i=0;i<DATA.length;i++) t.push('\u2116'+(i+1)+' \u2014 '+(S.times[i]?fmtDur(S.times[i]):'\u2014'));
+  L.push('По заданиям: '+t.join(' \u00b7 '));
+  L.push('Устройство: '+deviceRu()+' ('+detectOS()+', '+detectBrowser()+') \u00b7 попытка #'+S.session);
+  return clip(L.join('\n'),CONFIG.INT_LIMIT);
+}
+
+/* ================= SUBMISSION ================= */
+function finish(auto){
+  if(!S||S.finished) return;
+  if(TESTING){ closeScreenTime(); }
+  TESTING=false; if(tickTimer){ clearInterval(tickTimer); tickTimer=null; }
+  S.finished=true; S.auto=!!auto; S.finishedAt=Date.now();
+  if(auto) S.finishedAt=Math.min(S.finishedAt, S.startedAt+CONFIG.MINUTES*60000);
+  var r=evaluate(S.ans);
+  var payload={};
+  payload[CONFIG.ENTRY.firstName]=S.student.first;
+  payload[CONFIG.ENTRY.surname]=S.student.surname;
+  payload[CONFIG.ENTRY.group]=S.student.group;
+  payload[CONFIG.ENTRY.score]=scoreLine(r);
+  payload[CONFIG.ENTRY.errors]=errorsReport(r);
+  payload[CONFIG.ENTRY.integrity]=integrityReport();
+  var done={sent:false, payload:payload, copy:answersText(), t:S.finishedAt};
+  lsSet(CONFIG.DONE_KEY,done); save();
+  send(done);
+}
+function answersText(){
+  var L=['Grammar Test \u2014 Future Tenses \u00b7 Unit 3 (Variant 1)','Name: '+S.student.first+' '+S.student.surname+' \u00b7 Group: '+S.student.group,''];
+  for(var e=0;e<DATA.length;e++){
+    L.push('Exercise '+(e+1)+':');
+    if(DATA[e].type==='errcorr'){
+      for(var r=1;r<=8;r++){
+        var rm=cleanDisp(S.ans['4.'+r+'_m']), rf=cleanDisp(S.ans['4.'+r+'_f']);
+        L.push('  4.'+r+' '+(rm||rf?(rm||'\u2014')+' \u2192 '+(rf||'\u2014'):'\u2014'));
+      }
+      continue;
+    }
+    var its=DATA[e].items;
+    for(var i=0;i<its.length;i++){ var v=S.ans[its[i].id]; L.push('  '+its[i].id+' '+(v&&norm(v)?displayAnswer(its[i].id,v):'\u2014')); }
+  }
+  return L.join('\n');
+}
+function payloadPairs(p){
+  var pairs=[], k;
+  for(k in CONFIG.ENTRY){ if(!/^entry\.\d+$/.test(CONFIG.ENTRY[k])) throw new Error('Bad entry id: '+k); }
+  for(k in p){ if(/^entry\.\d+$/.test(k)) pairs.push([k,p[k]]); }
+  return pairs;
+}
+function formUrl(){ return 'https://docs.google.com/forms/d/e/'+CONFIG.FORM_ID+'/formResponse'; }
+function viaFetch(pairs){
+  var body=pairs.map(function(x){ return encodeURIComponent(x[0])+'='+encodeURIComponent(x[1]); }).join('&');
+  return fetch(formUrl(),{method:'POST',mode:'no-cors',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body});
+}
+function viaIframe(pairs,cb){
+  var f=document.createElement('form'); f.method='POST'; f.action=formUrl(); f.target='gfsink'; f.style.display='none'; f.acceptCharset='UTF-8';
+  for(var i=0;i<pairs.length;i++){ var t=document.createElement('textarea'); t.name=pairs[i][0]; t.value=pairs[i][1]; f.appendChild(t); }
+  document.body.appendChild(f);
+  var fired=false, ifr=$('gfsink');
+  function ok(){ if(fired) return; fired=true; cb(true); }
+  ifr.onload=ok; setTimeout(ok,5000);
+  try{ f.submit(); }catch(e){ fired=true; cb(false); }
+}
+var sending=false;
+function send(done){
+  if(sending) return; sending=true;
+  screenSending();
+  var pairs; try{ pairs=payloadPairs(done.payload); }catch(e){ sending=false; screenFailed(done); return; }
+  var settled=false;
+  function finishOk(){ if(settled) return; settled=true; sending=false; clearTimeout(guard); done.sent=true; done.sentAt=Date.now(); lsSet(CONFIG.DONE_KEY,done); lsDel(CONFIG.PROG_KEY); screenDone(); }
+  function finishFail(){ if(settled) return; settled=true; sending=false; clearTimeout(guard); screenFailed(done); }
+  var guard=setTimeout(finishFail,12000);
+  if(navigator.onLine===false){ setTimeout(finishFail,800); return; }
+  if(typeof fetch!=='function'){ viaIframe(pairs,function(ok){ ok?finishOk():finishFail(); }); return; }
+  viaFetch(pairs).then(finishOk,function(){
+    setTimeout(function(){
+      if(settled) return;
+      viaFetch(pairs).then(finishOk,function(){ if(settled) return; if(navigator.onLine===false){ finishFail(); return; } viaIframe(pairs,function(ok){ ok?finishOk():finishFail(); }); });
+    },1500);
+  });
+}
+function bare(){ TESTING=false; show('topbar',false); show('footbar',false); if(!$('overlay').classList.contains('hidden')) closeModal(); window.scrollTo(0,0); }
+function screenSending(){ bare(); app.innerHTML='<div class="card center noselect"><h2>Sending your answers\u2026</h2><p>Please do not close this page.</p></div>'; }
+function screenDone(){ bare(); app.innerHTML='<div class="card center noselect"><div class="big" aria-hidden="true">\u2713</div><h2>Your test has been submitted</h2><p>Thank you. Your answers have been sent to your teacher. You can close this page now.</p></div>'; }
+function screenAlready(){ bare(); app.innerHTML='<div class="card center noselect"><h2>You have already taken this test.</h2><p>Your answers were sent to your teacher. If you think this is a mistake, please talk to your teacher.</p></div>'; }
+function screenFailed(done){
+  bare();
+  app.innerHTML='<div class="card center"><h2>We could not send your answers</h2><p class="noselect">Please check your internet connection and press <b>Try again</b>. Your answers are saved on this device. If it still does not work, press <b>Copy my answers</b> and send them to your teacher.</p>'+
+   '<div class="mbtns" style="justify-content:center"><button class="btn" id="retry" type="button">Try again</button><button class="btn sec" id="copyA" type="button">Copy my answers</button></div><div class="err" id="cpMsg"></div></div>';
+  $('retry').onclick=function(){ send(done); };
+  $('copyA').onclick=function(){
+    var txt=done.copy||'';
+    function fallback(){ var ta=document.createElement('textarea'); ta.value=txt; ta.setAttribute('readonly',''); ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); var ok=false; try{ ok=document.execCommand('copy'); }catch(e){} document.body.removeChild(ta); $('cpMsg').textContent= ok?'Copied. Paste it into a message to your teacher.':'Copy failed. Please take a screenshot of this page.'; if(!ok){ var pre=document.createElement('pre'); pre.style.textAlign='left'; pre.style.whiteSpace='pre-wrap'; pre.textContent=txt; app.firstChild.appendChild(pre);} }
+    if(navigator.clipboard && window.isSecureContext){ navigator.clipboard.writeText(txt).then(function(){ $('cpMsg').textContent='Copied. Paste it into a message to your teacher.'; },fallback); } else fallback();
+  };
+}
+
+/* ================= BOOT ================= */
+function boot(){
+  try{
+    var q=new URLSearchParams(location.search);
+    if(q.get(CONFIG.RESET_PARAM)===CONFIG.RESET_VALUE){
+      lsDel(CONFIG.PROG_KEY); lsDel(CONFIG.DONE_KEY);
+      q.delete(CONFIG.RESET_PARAM);
+      var qs=q.toString(); history.replaceState(null,'',location.pathname+(qs?'?'+qs:'')+location.hash);
+    }
+  }catch(e){}
+  var done=lsGet(CONFIG.DONE_KEY);
+  if(done){ if(done.sent) screenAlready(); else send(done); return; }
+  var st=lsGet(CONFIG.PROG_KEY);
+  if(st && st.started && !st.finished){
+    S=st; S.reloads=(S.reloads||0)+1;
+    if(!S.times || S.times.length!==DATA.length){ S.times=[0,0,0,0,0,0,0]; }
+    var now=Date.now(); if(S.lastSeen && now-S.lastSeen>5000) S.gaps.push({at:S.lastSeen,dur:now-S.lastSeen});
+    S.splitState=false; S.devState=false;
+    if(remaining()<=0){ S.screenStart=Math.min(now,S.startedAt+CONFIG.MINUTES*60000); TESTING=true; finish(true); return; }
+    save(); beginTest(); return;
+  }
+  screenStart();
+}
+boot();
+})();
+</script>
+</body>
+</html>
